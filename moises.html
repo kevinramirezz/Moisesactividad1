@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mi Biografía | Moises Molina</title>
+
+<style>
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #1fa0db;
+    color: #334155;
+    line-height: 1.7;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(120deg, #071b36, #1d67a3);
+    color: rgb(76, 184, 211);
+    padding: 65px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #bfdbfe;
+    font-size: 1.1rem;
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* CUADROS PRINCIPALES */
+.seccion {
+    background: #42b2b6;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+    border-left: 6px solid #1684cc;
+    transition: transform 0.3s;
+}
+
+.seccion:hover {
+    transform: translateY(-5px);
+}
+
+/* TÍTULOS */
+h2 {
+    color: #075985;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+}
+
+/* PÁRRAFOS */
+p {
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+/* FOTOGRAFÍA DE PERFIL */
+.perfil {
+    text-align: center;
+}
+
+.foto-perfil {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    border: 6px solid #2fcece;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+    margin: 15px auto 25px;
+}
+
+/* TABLA DE COMIDAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+th {
+    background: #075985;
+    color: rgb(99, 205, 219);
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    background: #3eacce;
+    color: #16415c;
+    padding: 15px;
+    border-bottom: 1px solid #42b2b6;
+}
+
+tr:hover td {
+    background: #63c4ca;
+}
+
+/* DATOS ACADÉMICOS */
+.datos-actividad {
+    list-style: none;
+}
+
+.datos-actividad li {
+    background: #3eacce;
+    color: #16415c;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border-left: 4px solid #075985;
+}
+
+.datos-actividad strong {
+    color: #075985;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background: #071b36;
+    color: rgb(72, 175, 189);
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 600px) {
+
+    header {
+        padding: 40px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    .seccion {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .foto-perfil {
+        width: 150px;
+        height: 150px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header>
+    <h1>Mi Biografía</h1>
+    <p>Conociendo un poco más sobre mí</p>
+</header>
+
+<main>
+
+    <!-- BIOGRAFÍA -->
+    <section class="seccion perfil">
+
+        <h2>👤 Mi biografía</h2>
+
+        <img src="MOISES.jpg"
+        alt="Fotografía de Moisés"
+        class="foto-perfil">
+
+        <p>
+        Nací el 22 de marzo de 1995 en la ciudad de Lourdes
+        Colón, La Libertad, en un hogar lleno de alegría y cariño.
+        Durante mi infancia fui una persona muy curiosa a la que
+        siempre le gustaba explorar cada rincón de la casa y
+        aprender cosas nuevas.
+
+        Recuerdo con mucho aprecio las tardes después de la escuela
+        cuando salía a jugar con mis amigos y vecinos del pasaje.
+        Mis juegos favoritos de esa época eran las escondidas,
+        el fútbol en la calle y armar figuras con bloques de
+        construcción.
+
+        Esos momentos de niñez marcaron mi carácter y me enseñaron
+        el valor de la amistad y el trabajo en equipo.
+        </p>
+
+    </section>
+
+    <!-- TRABAJO Y PASATIEMPOS -->
+    <section class="seccion">
+
+        <h2>💼 Trabajo y pasatiempos</h2>
+
+        <p>
+        Parte de mi tiempo lo dedico a trabajar para Galvanissa
+        S.A. de C.V.
+
+        En mis ratos libres disfruto mucho escuchar música,
+        ver películas y salir a compartir con mi familia y amigos.
+
+        Otro de mis pasatiempos favoritos es practicar deporte
+        y conocer nuevos lugares los fines de semana.
+
+        Cada día busco mantener un equilibrio entre mis
+        responsabilidades académicas y las actividades que
+        me apasionan.
+        </p>
+
+    </section>
+
+    <!-- COMIDAS FAVORITAS -->
+    <section class="seccion">
+
+        <h2>🍽️ Mis comidas favoritas</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Comida favorita</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>01</td>
+                    <td>Pupusas revueltas</td>
+                </tr>
+
+                <tr>
+                    <td>02</td>
+                    <td>Pollo a la plancha con ensalada</td>
+                </tr>
+
+                <tr>
+                    <td>03</td>
+                    <td>Lasaña de carne</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- INFORMACIÓN ACADÉMICA -->
+    <section class="seccion">
+
+        <h2>🎓 Datos de la actividad</h2>
+
+        <ul class="datos-actividad">
+
+            <li>
+                <strong>Nombre:</strong>
+                Moises Ernesto Molina Cruz
+            </li>
+
+            <li>
+                <strong>Materia:</strong>
+                Comercio electrónico
+            </li>
+
+            <li>
+                <strong>Docente titular:</strong>
+                Lic. Daniela Alexandra Henríquez de Salazar
+            </li>
+
+        </ul>
+
+    </section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+<footer>
+
+    <p>© 2026 | Actividad U5 - Primera Práctica Evaluada</p>
+
+    <p>Moises Ernesto Molina Cruz</p>
+
+</footer>
+
+</body>
+</html>

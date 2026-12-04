@@ -1,0 +1,175 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #1fa0db;
+    color: #334155;
+    line-height: 1.7;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(120deg, #071b36, #1d67a3);
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #bfdbfe;
+    font-size: 1.1rem;
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* CUADROS PRINCIPALES */
+.seccion {
+    background: #42b2b6;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+    border-left: 6px solid #1684cc;
+    transition: transform 0.3s;
+}
+
+.seccion:hover {
+    transform: translateY(-5px);
+}
+
+/* TÍTULOS */
+h2 {
+    color: #075985;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+}
+
+/* PÁRRAFOS */
+p {
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+/* FOTOGRAFÍA */
+.perfil {
+    text-align: center;
+}
+
+.foto-perfil {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    border: 6px solid #2fcece;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+    margin: 15px auto 25px;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+th {
+    background: #075985;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    background: #3eacce;
+    color: #16415c;
+    padding: 15px;
+    border-bottom: 1px solid #42b2b6;
+}
+
+tr:hover td {
+    background: #63c4ca;
+}
+
+/* DATOS ACADÉMICOS */
+.datos-actividad {
+    list-style: none;
+}
+
+.datos-actividad li {
+    background: #3eacce;
+    color: #16415c;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border-left: 4px solid #075985;
+}
+
+.datos-actividad strong {
+    color: #075985;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background: #071b36;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 600px) {
+
+    header {
+        padding: 40px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    .seccion {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .foto-perfil {
+        width: 150px;
+        height: 150px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+}
